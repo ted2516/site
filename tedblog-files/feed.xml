@@ -3,12 +3,35 @@
     <title>tedblog</title>
     <link href="file://C:\Users\t\t/feed.xml" rel="self" />
     <link href="file://C:\Users\t\t" />
-    <updated>2026-12-14T23:17:32+08:00</updated>
+    <updated>2026-12-14T23:36:49+08:00</updated>
     <author>
         <name>ted</name>
     </author>
     <id>file://C:\Users\t\t</id>
 
+    <entry>
+        <title>hello</title>
+        <author>
+            <name>ted</name>
+        </author>
+        <link href="file://C:\Users\t\t/hello-3/"/>
+        <id>file://C:\Users\t\t/hello-3/</id>
+
+        <updated>2026-12-14T23:36:49+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p>😬1111111111111111111111111111111111111111111</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>😬1111111111111111111111111111111111111111111</p>
+
+<p>111222222222222</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>111</title>
         <author>
