@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>tedblog</title>
+    <link href="file://C:\Users\t\t/feed.xml" rel="self" />
+    <link href="file://C:\Users\t\t" />
+    <updated>2026-12-14T23:17:32+08:00</updated>
+    <author>
+        <name>ted</name>
+    </author>
+    <id>file://C:\Users\t\t</id>
+
+    <entry>
+        <title>111</title>
+        <author>
+            <name>ted</name>
+        </author>
+        <link href="file://C:\Users\t\t/111/"/>
+        <id>file://C:\Users\t\t/111/</id>
+
+        <updated>2026-12-14T23:17:32+08:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                <div class="gallery-wrapper"><div class="gallery" data-translation="添加图片" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="file:///C:/Users/t/t/media/posts/8/gallery/lexaloffle-picotron.png" data-size="128x128"><img loading="lazy" src="file:///C:/Users/t/t/media/posts/8/gallery/lexaloffle-picotron-thumbnail.png" alt="" width="128" height="128"></a></figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
+</feed>
