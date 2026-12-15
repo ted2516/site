@@ -7,7 +7,7 @@
     {
         "path": "/111/index.html",
         "type": "file",
-        "md5": "591cbd201fd41e879c1978668810ea24"
+        "md5": "df3a17e036b78316867c9e6b0c1ca1ad"
     },
     {
         "path": "404.html",
@@ -92,17 +92,17 @@
     {
         "path": "/authors/ted/index.html",
         "type": "file",
-        "md5": "8ea61a16c02bef593d0485329608ae3b"
+        "md5": "6f004519a261046dea5d9c70358aee4d"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "82b408d755fee1705a3c8dd9328ce09f"
+        "md5": "08b48e2b70cf66310aa25b8975672e8c"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "e61c5217dcc6b70f1bd1f15cf49338b6"
+        "md5": "1ee8e2efe76b0ae81ab052f7a6788b83"
     },
     {
         "path": "first-page",
@@ -122,7 +122,7 @@
     {
         "path": "/hello-3/index.html",
         "type": "file",
-        "md5": "010516bd2e4df6ef74a5ba34ab056dbf"
+        "md5": "ac3c82464378ca98f60131d70447374a"
     },
     {
         "path": "hello2",
@@ -142,12 +142,22 @@
     {
         "path": "/hello3/index.html",
         "type": "file",
-        "md5": "532f869df77e2efc9514c7f0420d521e"
+        "md5": "46fc0356020f6066491df563c8584a51"
+    },
+    {
+        "path": "hello4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/hello4/index.html",
+        "type": "file",
+        "md5": "1e66c9d129f9f18f2457f49bce527722"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "1ed2e008edde4c9480eedd3d25fe9abb"
+        "md5": "436ecdb09b83ae738a2ece65bf6ccfc9"
     },
     {
         "path": "media",
@@ -247,7 +257,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "5ffce7e2b76ce497393f865ec19a669d"
+        "md5": "06af9b7011e56866eb6eddddbeef1e64"
     },
     {
         "path": "sitemap.xsl",
