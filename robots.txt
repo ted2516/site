@@ -1,3 +1,0 @@
-User-agent: *
-Disallow:
-Sitemap: http://ted2516.github.io/site/sitemap.xml
